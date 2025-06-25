@@ -9,7 +9,7 @@ authors = [
     { name = "Cheshire Cat AI Contributors" },
 ]
 dependencies = [
-    "gunicorn==20.1.0",
+    "gunicorn==23.0.0",
     "uvicorn[standard]==0.20.0",
     "python-multipart==0.0.6",
     "pydantic==2.4.2",
