@@ -33,7 +33,7 @@ dependencies = [
     "huggingface-hub>=0.25.1",
     "beautifulsoup4==4.12.3",
     "pdfminer.six==20221105",
-    "unstructured==0.12.6",
+    "unstructured==0.18.18",
     "tiktoken==0.7.0",
     "tomli",
     "loguru==0.7.2",
